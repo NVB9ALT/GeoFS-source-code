@@ -1,6 +1,6 @@
 /* @preserve
  * Leaflet 1.8.0, a JS library for interactive maps. https://leafletjs.com
- * (c) 2010-2022 Vladimir Agafonkin, (c) 2010-2011 CloudMade
+ * (c) 2010-2022 Vladimir Agafonkin, (c) 2010-2011 CloudMad
  */
 !(function (t, i) {
     "object" == typeof exports && "undefined" != typeof module ? i(exports) : "function" == typeof define && define.amd ? define(["exports"], i) : i(((t = "undefined" != typeof globalThis ? globalThis : t || self).leaflet = {}));
